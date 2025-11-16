@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/atividade-1/atividade-1.iml" filepath="$PROJECT_DIR$/atividade-1/atividade-1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/atividade-2/atividade-2.iml" filepath="$PROJECT_DIR$/atividade-2/atividade-2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/atividade-3/atividade-3.iml" filepath="$PROJECT_DIR$/atividade-3/atividade-3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/atividade-4/atividade-4.iml" filepath="$PROJECT_DIR$/atividade-4/atividade-4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/avaliacaoa2-padroes-de-projeto.iml" filepath="$PROJECT_DIR$/avaliacaoa2-padroes-de-projeto.iml" />
+    </modules>
+  </component>
+</project>
